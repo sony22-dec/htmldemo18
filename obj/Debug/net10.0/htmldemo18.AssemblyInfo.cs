@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("htmldemo18")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6c98fa2e2f4d18260c2f6096247d748b0b0684a")]
 [assembly: System.Reflection.AssemblyProductAttribute("htmldemo18")]
 [assembly: System.Reflection.AssemblyTitleAttribute("htmldemo18")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
